@@ -1,0 +1,12 @@
+/bitrix/
+/upload/
+/TASK.html
+
+*.gif
+*.ico
+*.jpg
+*.jpeg
+*.png
+*.sql
+
+# 90717 + 2
